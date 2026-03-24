@@ -31,9 +31,9 @@ How to Run
 
 Project Files
 diabetes-prediction-ml/
-├── diabetes_prediction_ml.ipynb 
-├── README.md 
-├── LICENSE 
-└── requirements.txt 
+diabetes_prediction_ml.ipynb 
+README.md 
+LICENSE 
+requirements.txt 
 ## License
 CC BY-NC-ND 4.0
